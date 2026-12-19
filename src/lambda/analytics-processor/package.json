@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "aws-sdk": "^2.1450.0",
-    "uuid": "^9.0.0"
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
     "jest": "^29.6.0"
